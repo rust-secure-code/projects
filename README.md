@@ -91,6 +91,7 @@ Language-independent tools such as [Valgrind](https://www.valgrind.org/), [Dr. M
 |:------------:|:---------------------------------------:|:----------------------------------------------------------------------:|
 | cargo crev | https://github.com/dpc/crev | crev is an code review system as opposed to typically practiced code-change review system. |
 | cargo vet | https://github.com/mozilla/cargo-vet | a tool to help projects ensure that third-party Rust dependencies have been audited by a trusted source. |
+| Vestige | https://github.com/samvallad33/vestige | Deterministic Rust safety kernel, causal proof engine, and offline in-toto Statement v1 DSSE verifier that enforces 102+ pre-execution rules locally, logs commit receipts to a BLAKE3 MMR ledger with `fips204` ML-DSA hybrid envelopes, and verifies AI-authored pull requests without cloud dependencies. |
 
 ---
 # Books/Guides
